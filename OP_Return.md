@@ -85,9 +85,11 @@ Now, open up the two instances of cmd.exe or another OS command prompt and navig
 
 It is recommended you temporarily set the default path for both cmd’s to point towards the folder.
 Type in:
+
 `cd /d C:\<your folder location>` (remove the brackets)
 
 On the first cmd window, open the odin daemon. Type the following:
+
 `odind -daemon`
 
 Set the second cmd.exe window to quick editor, allowing you to copy paste.
@@ -95,6 +97,7 @@ Set the second cmd.exe window to quick editor, allowing you to copy paste.
 - Right mouse button now becomes paste, and enter becomes copy.
 
 Now unlock the ODIN client. Type:
+
 `odin-cli passphrase <your password> 600`
 
 > 600 is the time in seconds the wallet will remain open. In this example, that means it will be open for use for 10 minutes.
@@ -104,12 +107,15 @@ For the rest of this exercise, we will only be using the second cmd window. The 
 Now simply paste the line we created into the cmd window.
 
 For our exercise, the following line is returned to us:
+
 `010000000176fdc4877639a2b1344f2b8eff0e8f574b290451d7b7ab8b714c4b88932857790100000000ffffffff01c022be1d000000000f6a0d476f6f6462796520576f726c6400000000`
 
 Copy this line, and type:
+
 `odin-cli signrawtransaction 010000000176fdc4877639a2b1344f2b8eff0e8f574b290451d7b7ab8b714c4b88932857790100000000ffffffff01c022be1d000000000f6a0d476f6f6462796520576f726c6400000000”`
 
 For this exercise, we receive the following message:
+
 `{
   "hex": "010000000176fdc4877639a2b1344f2b8eff0e8f574b290451d7b7ab8b714c4b8893285779010000006a47304402200f848a103d06cb4f8a7bd571314fff2c1e52a5d130ac2b7f3ee5faf5325bc6e202200b23a0a7d5a1a6348d1edd49cdbb162545641f370a008c7e0a66403079d1d306012102f285704370a212d308afd673f589e1d7de75c1f070cdef4579fbb62d23043a6affffffff01c022be1d000000000f6a0d476f6f6462796520576f726c6400000000",
   "complete": true
@@ -120,6 +126,7 @@ From this entire message, we only want the hex code. Copy and paste the message 
 `010000000176fdc4877639a2b1344f2b8eff0e8f574b290451d7b7ab8b714c4b8893285779010000006a47304402200f848a103d06cb4f8a7bd571314fff2c1e52a5d130ac2b7f3ee5faf5325bc6e202200b23a0a7d5a1a6348d1edd49cdbb162545641f370a008c7e0a66403079d1d306012102f285704370a212d308afd673f589e1d7de75c1f070cdef4579fbb62d23043a6affffffff01c022be1d000000000f6a0d476f6f6462796520576f726c6400000000`
 
 Now type in:
+
 `odin-cli sendrawtransaction 010000000176fdc4877639a2b1344f2b8eff0e8f574b290451d7b7ab8b714c4b8893285779010000006a47304402200f848a103d06cb4f8a7bd571314fff2c1e52a5d130ac2b7f3ee5faf5325bc6e202200b23a0a7d5a1a6348d1edd49cdbb162545641f370a008c7e0a66403079d1d306012102f285704370a212d308afd673f589e1d7de75c1f070cdef4579fbb62d23043a6affffffff01c022be1d000000000f6a0d476f6f6462796520576f726c6400000000`
 
 And finally, we are returned a transaction ID!
@@ -127,6 +134,7 @@ And finally, we are returned a transaction ID!
 `505c63a7192885ab8ee986a5248c12ab2d5face8595bcbb6a634b893c11ebaba`
 
 When going to the GUI console, typing:
+
 `gettransaction 505c63a7192885ab8ee986a5248c12ab2d5face8595bcbb6a634b893c11ebaba`
 
 will now return a Hex code at the end.
