@@ -46,6 +46,7 @@ Enter this in the command line against the `D`; again, don’t use a space. Make
 
 # Dissecting The Command
 In the end, we will have a large command line to push through. It should look something like this:
+
 `odin-tx -create in=79572893884b4c718babb7d75104294b578f0eff8e2b4f34b1a2397687c4fd76:1 outscript=4.99:"OP_RETURN 0x0D476F6F6462796520576F726C64"`
 
 Where:
