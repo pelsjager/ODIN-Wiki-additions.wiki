@@ -48,9 +48,12 @@ Result:
 `xxxx`
 > (string) proposal fee hash (if successful) or error message (if failed)
 
-`Proposal-name`: Each proposal must have a name, which is limited to 20 characters. This provides an easy identifier later on and helps in finding the correct proposal.
 
-`Url`: Each proposal must be written down somewhere, explaining:
+`Proposal-name`
+Each proposal must have a name, which is limited to 20 characters. This provides an easy identifier later on and helps in finding the correct proposal.
+
+`Url`
+Each proposal must be written down somewhere, explaining:
 - What the goal is
 - How the goal will be achieved
 - Why the funds are required in achieving this goal
