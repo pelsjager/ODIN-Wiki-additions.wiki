@@ -47,27 +47,34 @@ In the end, we will have a large command line to push through. It should look so
 
 Where:
 1. `odin-tx -create in=`
+
 Is the command line to be executed in cmd.exe
 
 2. `79572893884b4c718babb7d75104294b578f0eff8e2b4f34b1a2397687c4fd76:1`
+
 Is your transactionID:vout
 
 3. `outscript=4.99:`
+
 Is the amount to be burned. In this example we have sent 5 ODIN to a brand new address, and the remaining 0.01 ODIN will serve as a mining fee
 
 4. `"OP_RETURN`
+
 is the burn address
 
 Now, this is where it gets tricky:
 5. `0x`
+
 Always required as a prefix for the Hex message
 
 6. `0D`
+
 The character size of the message, translated to Hex. Count the number of characters your message holds (“Goodbye World” is 13 characters; include the space!) and use the number converter to translate 13 to its Hex counterpart. Do not use a regular translator for this part!
 
 > Important! If you only get a single character in return as is the case here, put a “0” in front. The OP_Return requires 2 hex values, which is one byte in size. Stating a single value returns half a byte of value, which can not be expressed.
 		
 7. `476F6F6462796520576F726C64"`
+
 Is the message we are recording, translated into Hex. Use this ASCII to Hex conversion tool: rapidtables.com
 
 It is also suggested to remove the “Number delimiter”. By default, it will add spaces to your Hex code. We do not want those in our final input.
