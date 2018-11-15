@@ -28,8 +28,8 @@ To start, generate a new address by going to the console and typing: `getnewaddr
 
 4. Create the first part of the final command line in a text editor:
 
-`odin-tx -create in=transactionid:vout outscript=0.01:”OP_RETURN 0x`
-> reduce the outscript to the amount of ODIN you were going to burn minus 0.01);
+`odin-tx -create in=transactionid:vout outscript=4.99:”OP_RETURN 0x`
+> reduce the outscript to the amount of ODIN you were going to burn minus 0.01
 
 # The Message
 
