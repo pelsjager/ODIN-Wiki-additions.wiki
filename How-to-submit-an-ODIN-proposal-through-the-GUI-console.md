@@ -48,15 +48,16 @@ Result:
 `xxxx`
 > (string) proposal fee hash (if successful) or error message (if failed)
 
+### Explanation on Variables
 
 `Proposal-name`
-Each proposal must have a name, which is limited to 20 characters. This provides an easy identifier later on and helps in finding the correct proposal.
+> Each proposal must have a name, which is limited to 20 characters. This provides an easy identifier later on and helps in finding the correct proposal.
 
 `Url`
-Each proposal must be written down somewhere, explaining:
-- What the goal is
-- How the goal will be achieved
-- Why the funds are required in achieving this goal
+> Each proposal must be written down somewhere, explaining:
+> - What the goal is
+> - How the goal will be achieved
+> - Why the funds are required in achieving this goal
 
 > Note: The urls have a 64 character limit. If this poses a problem in submitting the proposal, please send @Pelsjager a message to get your URL shrunk through odin.ly
 
