@@ -21,11 +21,11 @@ To start, generate a new address by going to the console and typing: `getnewaddr
 
 1. For this example, we are burning 4.99 ODIN. Therefore, send 5 ODIN to this newly generated address. You can opt for less, such as 1 ODIN;
 2. After you have a confirmation, use
-`gettransaction <txid>
+`gettransaction <txid>`
 
 > The txid is the transaction ID of the 5 ODIN you just sent;
 3. Write down your transaction id and the vout
-> note: If the listunspent list is too great, you can gamble on the vout being either 1 or 0;
+
 4. Create the first part of the final command line in a text editor:
 
 `odin-tx -create in=transactionid:vout outscript=0.01:”OP_RETURN 0x`
