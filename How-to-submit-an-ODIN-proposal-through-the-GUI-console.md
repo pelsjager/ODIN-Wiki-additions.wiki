@@ -86,7 +86,7 @@ So, here we have:
 2. the proposal url (Reddit link)
 3. monthly payment (2)
 4. start block
-> (note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
+(note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
 5. the address
 6. the amount (500)
 ```
@@ -143,7 +143,7 @@ So, here we have again:
 2. the proposal url (Reddit link)
 3. monthly payment (2)
 4. start block
-> (note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
+(note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
 5. the address
 6. the amount (500)
 7. Fee-tx: The transaction fee received after preparing the proposal, visualized as “b426abf5683307c67c64ab300f521ac5267934c848c953d46103de0d974aacb8”
