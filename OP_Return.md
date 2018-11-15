@@ -24,6 +24,7 @@ To start, generate a new address by going to the console and typing: `getnewaddr
 3. Write down your transaction id and the vout
 > note: If the listunspent list is too great, you can gamble on the vout being either 1 or 0;
 4. Create the first part of the final command line in a text editor:
+
 `odin-tx -create in=transactionid:vout outscript=0.01:”OP_RETURN 0x`
 > reduce the outscript to the amount of ODIN you were going to burn minus 0.01);
 
