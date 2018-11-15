@@ -171,7 +171,7 @@ All the steps in quick succession to create a proposal:
 1. Create a wallet with 51 ODIN in a single address
 2. preparebudget "proposal-name" "url" payment-count block-start "odin-address" monthly-payment
 3. submitbudget "proposal-name" "url" payment-count block-start "odin-address" monthly-payment "fee-tx" ← the fee-tx is the result from the preparebudget command
-4. Add like “budgetvotemode=suggest” to odin.cfg
+4. Add like “budgetvotemode=suggest” to odin.conf
 ```
 
 Confirm successful submission through
