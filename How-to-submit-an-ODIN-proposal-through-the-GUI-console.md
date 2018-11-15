@@ -82,12 +82,13 @@ The example shown in the console shows the following:
 
 So, here we have:
 ```
-name (test-proposal)
-the proposal url (Reddit link)
-monthly payment (2)
-start block (Note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
-the address
-the amount (500)
+1. name (test-proposal)
+2. the proposal url (Reddit link)
+3. monthly payment (2)
+4. start block
+> (note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
+5. the address
+6. the amount (500)
 ```
 
 Once this preparation is successful, you will receive a proposal fee hash. This will be required in the next step.
@@ -136,14 +137,16 @@ So, utilizing the previous example, our actual proposal will look like this:
 
 This is the same as the previous, except for the addition of the proposal fee hash.
 So, here we have again: 
+
 ```
-name (test-proposal)
-the proposal url (Reddit link)
-monthly payment (2)
-start block (Note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
-the address
-the amount (500)
-“Fee-tx”: The transaction fee received after preparing the proposal, visualized as “b426abf5683307c67c64ab300f521ac5267934c848c953d46103de0d974aacb8”
+1. name (test-proposal)
+2. the proposal url (Reddit link)
+3. monthly payment (2)
+4. start block
+> (note: Our superblocks take place in increments of 43200, so the next one will be at 86400 at the time of writing. Here it is visualized as 820800)
+5. the address
+6. the amount (500)
+7. Fee-tx: The transaction fee received after preparing the proposal, visualized as “b426abf5683307c67c64ab300f521ac5267934c848c953d46103de0d974aacb8”
 ```
 
 # Preparing the Receiving Wallet
