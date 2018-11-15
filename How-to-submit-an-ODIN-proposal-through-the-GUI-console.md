@@ -25,7 +25,7 @@ Go to the console and enter
 This will give you a short breakdown in the console already. We will break down the individual elements required here.
 
 Arguments:
-1. `proposal-name`
+`1. proposal-name`
 > (string, required) Desired proposal name (20 character limit)
 
 2. `url` > 
