@@ -42,7 +42,7 @@ Now that the Blockchain end has been handled, we're moving on to the message:
 
 3. Translate your message to Hex using the following tool: [Rapidtables.com converter](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html). For this exercise, it translates to
 `476F6F6462796520576F726C64`
-Enter this in the command line against the `D`; again, don’t use a space. Make sure to finish the command line by entering with quotation marks `“`.
+Enter this in the command line against the `D`; again, don’t use a space. Make sure to finish the command line by ending the line with quotation marks `“`.
 
 # Dissecting The Command
 In the end, we will have a large command line to push through. It should look something like this:
