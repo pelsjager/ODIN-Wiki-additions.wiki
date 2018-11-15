@@ -25,22 +25,23 @@ Go to the console and enter
 This will give you a short breakdown in the console already. We will break down the individual elements required here.
 
 Arguments:
+
 `1. proposal-name`
 > (string, required) Desired proposal name (20 character limit)
 
-2. `url` > 
+`2. url` > 
 > (string, required) URL of proposal details (64 character limit)
 
-3. `payment-count`
+`3. payment-count`
 > (numeric, required) Total number of monthly payments
 
-4. `block-start`
+`4. block-start`
 > (numeric, required) Starting super block height
 
-5. `odin-address`
+`5. odin-address`
 > (string, required) ODIN address to send payments to
 
-6. `monthly-payment`
+`6. monthly-payment`
 > (numeric, required) Monthly payment amount
 
 Result:
@@ -98,25 +99,25 @@ Submit proposal to the network
 
 Arguments:
 Arguments:
-1. `proposal-name`
+`1. proposal-name`
 > (string, required) Desired proposal name (20 character limit)
 
-2. `url` > 
+`2. url` > 
 > (string, required) URL of proposal details (64 character limit)
 
-3. `payment-count`
+`3. payment-count`
 > (numeric, required) Total number of monthly payments
 
-4. `block-start`
+`4. block-start`
 > (numeric, required) Starting super block height
 
-5. `odin-address`
+`5. odin-address`
 > (string, required) ODIN address to send payments to
 
-6. `monthly-payment`
+`6. monthly-payment`
 > (numeric, required) Monthly payment amount
 
-7. `fee-tx`
+`7. fee-tx`
 > (string, required) Transaction hash from preparebudget command
 
 Result:
