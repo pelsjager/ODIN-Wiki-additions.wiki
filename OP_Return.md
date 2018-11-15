@@ -15,7 +15,7 @@ Make sure the address you’re sending from has a limited amount of ODIN. The en
 
 These resources will be linked again when they are required.
 
-# The Kick Off
+# The Command Line
 
 To start, generate a new address by going to the console and typing: `getnewaddress`.
 
@@ -27,7 +27,9 @@ To start, generate a new address by going to the console and typing: `getnewaddr
 `odin-tx -create in=transactionid:vout outscript=0.01:”OP_RETURN 0x`
 > reduce the outscript to the amount of ODIN you were going to burn minus 0.01);
 
-This settles the blockchain part. Now for the message:
+# The Message
+
+Now that the Blockchain end has been handled, we're moving on to the message:
 
 1. Type out your message and count the number of characters it has, including the spaces.
 > The message should be less than 140 bytes. For small messages, this really doesn’t matter much. Larger messages may receive an error. Our message for this exercise will be “Goodbye World”. The character count is 13.
@@ -38,6 +40,7 @@ This settles the blockchain part. Now for the message:
 `476F6F6462796520576F726C64`
 Enter this in the command line against the `D`; again, don’t use a space. Make sure to finish the command line by entering with quotation marks `“`.
 
+# Dissecting The Command
 In the end, we will have a large command line to push through. It should look something like this:
 `odin-tx -create in=79572893884b4c718babb7d75104294b578f0eff8e2b4f34b1a2397687c4fd76:1 outscript=4.99:"OP_RETURN 0x0D476F6F6462796520576F726C64"`
 
@@ -67,6 +70,8 @@ The character size of the message, translated to Hex. Count the number of charac
 Is the message we are recording, translated into Hex. Use this ASCII to Hex conversion tool: rapidtables.com
 
 It is also suggested to remove the “Number delimiter”. By default, it will add spaces to your Hex code. We do not want those in our final input.
+
+# Creating, Signing and Sending the Transaction
 
 Now, open up the two instances of cmd.exe or another OS command prompt and navigate to your ODIN Client folder.
 
