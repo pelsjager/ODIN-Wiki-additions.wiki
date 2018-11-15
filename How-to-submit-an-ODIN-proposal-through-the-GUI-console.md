@@ -95,14 +95,14 @@ Once this preparation is successful, you will receive a proposal fee hash. This 
 # Submitting your proposal
 Now that we have prepared our masternode proposal, we have received a proposal fee hash. We will need this in the next step.
 
-You can see the following information in the console if you type “submitbudget”:
+You can see the following information in the console if you type `submitbudget`:
 
-submitbudget "proposal-name" "url" payment-count block-start "odin-address" monthly-payment "fee-tx"
+`submitbudget "proposal-name" "url" payment-count block-start "odin-address" monthly-payment "fee-tx"`
 
-Submit proposal to the network
+# Submiting Your Proposal to the Network
 
 Arguments:
-Arguments:
+
 `1. proposal-name`
 > (string, required) Desired proposal name (20 character limit)
 
