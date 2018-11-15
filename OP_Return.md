@@ -1,6 +1,6 @@
 # Creating an OP_Return transaction on the ODIN Blockchain
 
-For this guide, we will be recording the words “Goodbye World” into the Blockchain. By burning a number of coins, you can record any message up to 140 bytes into the blockchain. As long as a single wallet is actively running, the message will be accessible.
+For this guide, we will be recording the words “Goodbye World” into the Blockchain. By burning a number of coins, you can record any message up to 80 bytes into the blockchain. As long as a single wallet is actively running, the message will be accessible.
 
 There are several steps, and the blockchain works with hex codes. Therefore, some hex translation tools are required:
 - https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html
@@ -36,7 +36,7 @@ To start, generate a new address by going to the console and typing: `getnewaddr
 Now that the Blockchain end has been handled, we're moving on to the message:
 
 1. Type out your message and count the number of characters it has, including the spaces.
-> The message should be less than 140 bytes. For small messages, this really doesn’t matter much. Larger messages may receive an error. Our message for this exercise will be “Goodbye World”. The character count is 13.
+> The message should be less than 80 bytes. For small messages, this really doesn’t matter much. Larger messages may receive an error. Our message for this exercise will be “Goodbye World”. The character count is 13.
 
 2. Translate the character count to Hex. Use this tool: [Coderstoolbox](https://coderstoolbox.net/number/). In the “Decimal” field you enter your character amount, and you use the value returned in the field “Hex (16)”. This is entered in the command line against the `0x` (so do not use a space here). For this exercise, the value is `D`.
 
