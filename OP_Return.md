@@ -102,7 +102,7 @@ Set the second cmd.exe window to quick editor, allowing you to copy paste.
 
 Now unlock the ODIN client. Type:
 
-`odin-cli passphrase <your password> 600`
+`odin-cli walletpassphrase <your password> 600`
 
 > 600 is the time in seconds the wallet will remain open. In this example, that means it will be open for use for 10 minutes.
 
